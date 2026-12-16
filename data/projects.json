@@ -5,7 +5,7 @@
     "category": "commercial",
     "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1788771765/thumb_1_lgcvn7.jpg",
     "vimeo_id": "1224555879",
-    "sort_order": 1,
+    "sort_order": 4,
     "visible": 1
   },
   {
@@ -14,6 +14,15 @@
     "category": "commercial",
     "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1788878668/thumb_2_nw6jjm.jpg",
     "vimeo_id": "1224950097",
+    "sort_order": 1,
+    "visible": 1
+  },
+  {
+    "id": 15,
+    "title": "Two names, one beautiful journey — NIRISHI ❤️",
+    "category": "reel",
+    "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1797429407/thumb_1_u40w9o.jpg",
+    "vimeo_id": "1255831651",
     "sort_order": 1,
     "visible": 1
   },
@@ -123,15 +132,6 @@
     "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1781906355/farewellthumb_wqkmg8.jpg",
     "vimeo_id": "1202943521",
     "sort_order": 13,
-    "visible": 1
-  },
-  {
-    "id": 15,
-    "title": "Two names, one beautiful journey — NIRISHI ❤️",
-    "category": "reel",
-    "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1797429407/thumb_1_u40w9o.jpg",
-    "vimeo_id": "1255831651",
-    "sort_order": 1,
     "visible": 1
   }
 ]
