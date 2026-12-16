@@ -1,11 +1,20 @@
 [
   {
+    "id": 13,
+    "title": "Delivered. Captured. Remembered. 🚘✨",
+    "category": "commercial",
+    "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1788771765/thumb_1_lgcvn7.jpg",
+    "vimeo_id": "1224555879",
+    "sort_order": 1,
+    "visible": 1
+  },
+  {
     "id": 14,
     "title": "She dreamed it. She worked for it. Now she drives it. 🔥🔑",
     "category": "commercial",
     "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1788878668/thumb_2_nw6jjm.jpg",
     "vimeo_id": "1224950097",
-    "sort_order": 1,
+    "sort_order": 4,
     "visible": 1
   },
   {
@@ -42,15 +51,6 @@
     "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1782073385/R_R_%EF%B8%8F_sqbyzj.jpg",
     "vimeo_id": "1199859780",
     "sort_order": 4,
-    "visible": 1
-  },
-  {
-    "id": 13,
-    "title": "Delivered. Captured. Remembered. 🚘✨",
-    "category": "commercial",
-    "thumbnail": "https://res.cloudinary.com/dlycivn73/image/upload/v1788771765/thumb_1_lgcvn7.jpg",
-    "vimeo_id": "1224555879",
-    "sort_order": 1,
     "visible": 1
   },
   {
